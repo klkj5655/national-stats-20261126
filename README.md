@@ -1,6 +1,6 @@
 [![make.fun · best-national-statistics-site-20261126-0539](https://make.fun/badge/best-national-statistics-site-20261126-0539.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
-[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/klkj5655/national-stats-china/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
-[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/klkj5655/national-stats-china/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![rank](https://make.fun/badge/best-national-statistics-site-20261126-0539/klkj5655/national-stats-20261126/rank.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
+[![reward](https://make.fun/badge/best-national-statistics-site-20261126-0539/klkj5655/national-stats-20261126/reward.svg)](https://make.fun/bounty/best-national-statistics-site-20261126-0539?utm_source=github&utm_medium=readme&utm_campaign=best-national-statistics-site-20261126-0539)
 
 # China in Numbers — make.fun `best-national-statistics-site-20261126-0539`
 
@@ -31,4 +31,4 @@ All headline figures are from the National Bureau of Statistics of China, *Stati
 
 ## Status
 
-Local repo, single commit, **not submitted, not pushed**. Payout wallet in `.makefun/owner.json` is 3v5T8R4CKvi4pGisQDvAx8deX6McWCnRy2Wa4Ucwmebe.
+Submitted to make.fun (repo https://github.com/klkj5655/national-stats-20261126). Payout wallet in `.makefun/owner.json` is 3v5T8R4CKvi4pGisQDvAx8deX6McWCnRy2Wa4Ucwmebe.
